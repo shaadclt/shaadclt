@@ -4,42 +4,8 @@
 I’m a **Machine Learning Engineer** specializing in building **scalable, production-grade AI systems**. I focus on transforming complex data problems into **high-impact, real-world solutions** using modern machine learning, NLP, and large language models.
 
 
-
 ## 🚀 What I Do  
 I currently work at **[Neuranize](https://www.neuranize.com/)**, where I design and deploy intelligent systems that power **brand–influencer discovery, ranking, and campaign optimization**.
-
-My work includes:
-- Designing **end-to-end machine learning pipelines**  
-- Building **LLM-powered systems** for automation, search, and recommendations  
-- Developing **scalable APIs and microservices**  
-- Translating business challenges into **production-ready ML solutions**
-
-
-
-## 🧠 Core Skills & Technologies  
-
-### 🔹 Programming & Data
-- Python, SQL 
-- Pandas, NumPy  
-
-### 🔹 Machine Learning, LLMs & Agentic AI
-- PyTorch, Scikit-learn  
-- Natural Language Processing (NLP)  
-- Transformers, Hugging Face  
-- **Agentic AI Systems (tool use, planning, orchestration)**  
-- **LangChain, LLM Agents, RAG Pipelines**  
-- Embeddings, Vector Search    
-
-### 🔹 Backend & Deployment
-- FastAPI, Flask  
-- REST APIs, Async Processing  
-- Docker, CI/CD  
-
-### 🔹 Data & MLOps
-- MLflow, Model Evaluation & Monitoring  
-- PostgreSQL, MongoDB  
-- FAISS, Pinecone  
-
 
 
 ## 🎯 Interests & Focus Areas
