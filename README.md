@@ -19,10 +19,6 @@ I currently work at **[Neuranize](https://www.neuranize.com/)**, where I design 
 - 🔗 **LinkedIn:** https://www.linkedin.com/in/mshaadk/  
 - 💼 Open to collaborations, research opportunities, and impactful AI projects  
 
----
-
-### 🔍 SEO Keywords
-`Machine Learning Engineer`, `AI Engineer`, `NLP`, `LLM`, `PyTorch`, `FastAPI`, `LangChain`, `Data Science`, `Artificial Intelligence`, `MLOps`, `Deep Learning`, `AI Developer`, `Open Source`
 
 <div align="center">
             <a href="https://www.buymeacoffee.com/shaadclt" target="_blank" style="display: inline-block;">
