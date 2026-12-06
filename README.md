@@ -1,24 +1,16 @@
-# 👋 Hi, I’m Mohamed Shaad  
-**Machine Learning Engineer | AI Engineer | LLM & NLP Specialist**
+# 👋 Hi, I'm Mohamed Shaad
+**Machine Learning Engineer | LLMs, NLP & Agentic AI**
 
-I’m a **Machine Learning Engineer** specializing in building **scalable, production-grade AI systems**. I focus on transforming complex data problems into **high-impact, real-world solutions** using modern machine learning, NLP, and large language models.
+I build **production-grade AI systems** with LLMs, LangGraph agents, RAG, and FastAPI. At **[Neuranize](https://www.neuranize.com/)** I work on brand–influencer discovery, ranking, and campaign optimization, where my systems cut manual effort by **60–70%** across querying, outreach, and influencer matching.
 
+## 🧰 Tech Stack
+- **GenAI & Agents:** LangChain, LangGraph, MCP, RAG, LangSmith, RAGAS, Hugging Face
+- **Core:** Python, FastAPI, PyTorch, Scikit-learn, Pandas, NumPy
+- **Data:** PostgreSQL, MongoDB, MySQL, Pinecone, FAISS, Chroma
+- **MLOps & Cloud:** Docker, GitHub Actions, MLflow, AWS (EC2, ECR, S3)
 
-## 🚀 What I Do  
-I currently work at **[Neuranize](https://www.neuranize.com/)**, where I design and deploy intelligent systems that power **brand–influencer discovery, ranking, and campaign optimization**.
-
-
-## 🎯 Interests & Focus Areas
-- Large Language Models (LLMs)  
-- Applied AI & ML Research  
-- Intelligent Automation & AI Agents  
-- Scalable AI Products  
-
-
-## 🤝 Let’s Connect
-- 🔗 **LinkedIn:** https://www.linkedin.com/in/mshaadk/  
-- 💼 Open to collaborations, research opportunities, and impactful AI projects  
-
+## 🤝 Let's Connect
+🔗 [LinkedIn](https://www.linkedin.com/in/mshaadk/) · 💼 Open to collaborations, research, and impactful AI projects
 
 <div align="center">
             <a href="https://www.buymeacoffee.com/shaadclt" target="_blank" style="display: inline-block;">
