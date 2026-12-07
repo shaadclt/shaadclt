@@ -10,7 +10,8 @@ I build **production-grade AI systems** with LLMs, LangGraph agents, RAG, and Fa
 - **MLOps & Cloud:** Docker, GitHub Actions, MLflow, AWS (EC2, ECR, S3)
 
 ## 🤝 Let's Connect
-🔗 [LinkedIn](https://www.linkedin.com/in/mshaadk/) · 💼 Open to collaborations, research, and impactful AI projects
+🔗 [LinkedIn](https://www.linkedin.com/in/mshaadk/) 
+💼 Open to collaborations, research, and impactful AI projects
 
 <div align="center">
             <a href="https://www.buymeacoffee.com/shaadclt" target="_blank" style="display: inline-block;">
